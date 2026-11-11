@@ -1,0 +1,8 @@
+{
+  "name": "CloneDetect AI",
+  "description": "LLM-Assisted Code Clone Detection Using Code Embeddings. Semantic code clone detection using vector embeddings, cosine similarity, and LLM verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
